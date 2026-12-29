@@ -1,130 +1,47 @@
-# Dog Walk Clone — White-Label Pet Care Service Marketplace Platform by Miracuves
+# Dog Walk Clone by Miracuves
 
-[![Live Demo](https://img.shields.io/badge/Live_Demo-Try_Now-e8344f?style=for-the-badge)](https://mxdemo.mimeld.com)
-[![Website](https://img.shields.io/badge/Solution_Page-miracuves.com-0b0b10?style=for-the-badge)](https://miracuves.com/dog-walk-clone/)
-[![Delivery](https://img.shields.io/badge/Go_Live-6_Working_Days-2ecc8f?style=for-the-badge)](https://miracuves.com/dog-walk-clone/#features)
-[![Support](https://img.shields.io/badge/Support-60_Days_+_12mo_Updates-blue?style=for-the-badge)](https://miracuves.com/dog-walk-clone/#features)
+Launch a dog walking app with our white-label Dog Walk clone: pet profiles, walker bookings, provider pricing and an admin panel.
 
-**MXDemo** is a production-ready, white-label Dog Walk clone: a complete pet-care service marketplace with owner, walker, and admin panels — delivered with **100% source code ownership** in **6 working days**.
+**[See the live demo](https://miracuves.com/dog-walk-clone/#demo)** · **[Solution page](https://miracuves.com/dog-walk-clone/)** · **[Talk to us](https://miracuves.com/contact/)**
 
-> 🐾 **See it running before you talk to anyone.** Live owner app, walker dashboard, and admin console — demo credentials are printed on the [solution page](https://miracuves.com/dog-walk-clone#demo). No sales call required.
+## Main features
 
----
+- Six Pet Services
+- Booking Form & Schedule
+- Pet Profiles & Records
+- Provider Panels & Diary
+- Bookings List & Status
+- Messaging & Alerts
+- Payments, Tax & Gateways
+- Reviews & Ratings
+- Pet Shop
+- Earnings & Commission
+- Admin Console
+- Accounts & Onboarding
 
-## 🚀 Live Demos
+## Price
 
-| Environment | URL | What you can test |
-|---|---|---|
-| 📱 Owner App | [mas.mimeld.com](https://mas.mimeld.com) | Book walk, sit, board, vet chat |
-| 🌐 Web Portal | [mxdemo.mimeld.com](https://mxdemo.mimeld.com) | Full pet-care experience in browser |
-| 🐕 Walker Dashboard | [Solution page → Demo](https://miracuves.com/dog-walk-clone#demo) | Bookings, walks, photos, payouts |
-| 🛠️ Admin Console | [Solution page → Demo](https://miracuves.com/dog-walk-clone#demo) | Walkers, services, regions, analytics |
+**$2,499**, one-time, in USD.
 
-Demo credentials for all environments: **[miracuves.com/dog-walk-clone → Demo section](https://miracuves.com/dog-walk-clone/#demo)**
+Prices checked 29 December 2026. The [solution page](https://miracuves.com/dog-walk-clone/#pricing) always shows the current price.
 
----
+## What is included
 
-## ✨ What Makes This Dog Walk Clone Different
+- Full source code, handed over to you
+- Your name, logo and colors
+- Delivery in 6 working days for the ready-made build; custom work is scoped separately
+- 60 days of guidance, 6 months of priority bug fixes and 12 months of Android and iOS compliance updates
 
-Most pet-care scripts stop at "search a walker." This platform ships with the features that actually run a pet-care *business*:
+The full list is in [what's included](https://miracuves.com/dog-walk-clone/#included), and common questions are answered in the [FAQ](https://miracuves.com/dog-walk-clone/#faq).
 
-- **Background-Checked Walkers** — ID + background check on every walker — what pet owners actually pay for
-- **Live GPS Walk Tracking** — owner sees route, distance, time, photos + notes after every walk — same feed Rover uses
-- **Recurring-Booking Engine** — weekly/daily walks and drop-ins — what drives LTV in pet-care
-- **Boarding & Home-Sitting** — stay-at-home-sitter, kennel, day-care modes — same network Rover uses
-- **Vet Chat Add-On** — in-app vet chat with subscription — what makes the platform comprehensive
+## About this repository
 
-## 📦 Core Features
+This is a product overview. The source code is delivered to clients on purchase and is not published here.
 
-**Pet Owner:** book walks/sits/boardings · vet chat · live walk tracking (GPS + photos) · billing · reviews
+## About Miracuves
 
-**Walker / Sitter:** profile & background check · bookings · GPS walks · photo reports · earnings dashboard · payouts
-
-**Admin:** walker verification · service categories · commission engine · dispute resolution · analytics
-
-## 🏗️ Architecture
-
-```mermaid
-flowchart LR
-    A[Owner App<br/>Flutter]
-    B[Web Portal<br/>Responsive]
-    W[Walker Dashboard]
-    AD[Admin Console]
-    A --> G[REST API<br/>Node.js]
-    B --> G
-    W --> G
-    AD --> G
-    G --> DB[(MongoDB)]
-    G --> GPS[GPS<br/>Mapbox]
-    GPS --> A
-    G --> PAY[Stripe Connect]
-    G --> VET[Vet Chat<br/>Service]
-```
-
-**Stack:** Flutter mobile apps · Node.js backend · MongoDB · Stripe Connect · Mapbox for GPS · Twilio for SMS · Stripe Connect, regional gateways
-
-## 📋 What’s Included
-
-- ✅ Full source code — backend, web, mobile apps, panels (no encryption, no license locks)
-- ✅ Deployment to your servers & app store submission assistance
-- ✅ Your branding — white-label rename, logo, colors, domain
-- ✅ 60 days post-launch support + 12 months of free updates
-- ✅ Documentation & handover
-
-**Pricing:** from **$3,699**, transparent on the [solution page](https://miracuves.com/dog-walk-clone/#features) — no "contact us for quote" games.
-
-## 🆚 Why Not Build From Scratch?
-
-Custom pet-care platforms run $60k–$250k and 4–8 months. A proven white-label base gets you to market in 6 working days for a fraction of that, with your budget preserved for walker vetting and growth marketing.
-
-## 📚 Resources
-
-- 📖 [Dog Walk Clone — Full Solution Page](https://miracuves.com/dog-walk-clone) (features, pricing, demos, FAQ)
-- 💰 [How Much Does a Pet Care App Cost in 2026?](https://miracuves.com/dog-walk-clone#features) pricing breakdown & what's included
-- 📝 [Best Dog Walk Clone Script in 2026](https://miracuves.com/dog-walk-clone#features) features, pricing & launch guide
-- 🧠 [GPS Walk Reports: The Retention Mechanic for Rover-Style Apps](https://miracuves.com/dog-walk-clone#features) live walks, photo reports
-- ✅ [Miracuves Facts & Claims Ledger](https://miracuves.com/dog-walk-clone#faq) every claim we make, verified
-- 💻 [Dog Walk Clone — Technical Stack](https://miracuves.com/dog-walk-clone#techstack) languages, databases, infra, payments, hosting
-- 🔄 [Dog Walk Clone — How It Works / User Flow](https://miracuves.com/dog-walk-clone#flow) step-by-step product walkthrough
-
-## 🏢 About Miracuves
-
-[Miracuves Solutions](https://miracuves.com) builds white-label clone apps and custom software from Mumbai, India — 90+ ready-made solutions, live demos for every product, transparent pricing, and delivery in 6 working days. Operating since 2010.
-
-**Talk to us:** [WhatsApp](https://wa.me/919830009649) · [Schedule a consultation](https://miracuves.com/schedule-consultation/) · [miracuves.com](https://miracuves.com)
+[Miracuves](https://miracuves.com/) is a software company in Mumbai, India, building ready-made and custom software since 2010. Every figure we publish is explained in our [facts ledger](https://miracuves.com/facts/), and client work is in the [portfolio](https://miracuves.com/portfolio/).
 
 ---
 
-### ⚠️ Note on This Repository
-
-This repository is a product overview. The full source code is delivered to clients on purchase — see [what’s included](https://miracuves.com/dog-walk-clone/#features). For a hands-on evaluation, use the live demos above; credentials are public on the solution page.
-
-*Keywords: dog walk clone, dog walk clone script, pet care, dog walking, pet sitting, white label Rover, pet marketplace, Flutter pets, Node.js pet care*
-
----
-
-<!--
-══════════════════════════════════════════════════
-TEMPLATE VARIABLE KEY — auto-generated from Netflix-Clone pattern
-══════════════════════════════════════════════════
-{APP_NAME}        Dog Walk Clone
-{MX_NAME}         MXDemo
-{CATEGORY}        Pet Care Service Marketplace Platform
-{DEMO_WEB}        mxdemo.mimeld.com
-{PRICE}           $3,699
-{SLUG}            dog-walk-clone
-{SOLUTION_URL}    https://miracuves.com/dog-walk-clone/
-{VERTICAL}        pets
-
-See /tmp/verticals/pets.txt for the vertical config used to generate this README.
-══════════════════════════════════════════════════
--->
-
----
-
-## 🏛️ Sovereign Architecture & Institutional Engineering Reference
-
-For technical teams evaluating enterprise-scale deployments, custom white-label licensing, or sovereign source code ownership:
-
-- **100% Full Source Code Ownership:** Production-grade native mobile (iOS/Android) and distributed web microservices deployed to your own private AWS/GCP cloud.
-- **Zero Marketplace Take-Rates:** Retain 100% of platform gross merchandise volume (GMV) and transaction revenue with sovereign billing infrastructure.
+Third-party names and trademarks belong to their owners. Miracuves is not affiliated with, endorsed by or sponsored by them.
